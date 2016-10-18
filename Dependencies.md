@@ -10,7 +10,7 @@ Note:
 ```
 
 
-- 1.10.2-1
+- 1.10.2-1 ~ 1.10.2-2
   - ※ こちらのバージョンはMinecraft Forge 1.10.2-12.18.1.2092以降が必須となります
   - [Minecraft Forge][forge]:       1.10.2-12.18.1.2092 ~
   - [DependencyResolver][resolver]: 1.0 ~
